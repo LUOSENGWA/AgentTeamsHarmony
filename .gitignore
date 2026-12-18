@@ -1,0 +1,51 @@
+# 构建与依赖产物
+/node_modules
+/oh_modules
+**/node_modules
+**/oh_modules
+**/build
+/.hvigor
+.cxx
+**/.test
+/.appanalyzer
+
+# 本机环境与编辑器
+/local.properties
+/.idea
+/.vscode
+/.clangd
+/.clang-format
+/.clang-tidy
+
+# 本地签名配置（勿入库；模板见 build-profile.example.json5）
+/build-profile.json5
+agentteams-dev-signing/
+
+# 本地草稿与回收站
+/.trash
+state/
+/.worktrees/
+
+# 本地验证产物 / 截图
+/.regress/
+/qa-screens/
+
+# 本地缓存与本地文档（不进推送树）
+/.cache
+/docs/
+
+# 常见本地/临时/密钥文件
+.env
+*.log
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.orig
+*.swp
+*.p12
+*.p7b
+*.pem
+*.key
+*.jks
+*.keystore

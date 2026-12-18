@@ -1,0 +1,16 @@
+{
+  "app": {
+    "bundleName": "io.agentscope.agentteams.hmos",
+    "vendor": "AgentScope",
+    // 每次换图标或交付新版必须递增 versionCode：桌面 launcher 按
+    // bundleName+versionCode 缓存应用图标，versionCode 不变时 install -r
+    // 后桌面图标不刷新（启动画面不受影响，每次都现渲染）
+    // 图标背景：「恒定白底」（纯白底+绿字，深浅桌面都清晰；不再提供 dark 黑底变体）；
+    // 0.5.1 起 versionName 与 entry/src/main/ets/services/AppVersion.ets 的
+    // APP_VERSION 保持一致（首页版本串读本文件，自检页/health 读常量）
+    "versionCode": 1000121,
+    "versionName": "0.5.1 beta1",
+    "icon": "$media:layered_image",
+    "label": "$string:app_name"
+  }
+}

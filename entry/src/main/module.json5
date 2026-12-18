@@ -1,0 +1,96 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "EntryAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "routerMap": "$profile:router_map",
+    // 权限口径（逐项按官方文档与 SDK d.ts 核对，只声明真正需要的）：
+    //   · INTERNET —— 联网（http 请求 / 媒体 / ArkWeb；normal 级 system_grant，安装即授予）。
+    //   · READ_WRITE_DOCUMENTS_DIRECTORY —— 公共目录 Documents 及子目录访问（user_grant、normal；仅 PC/2in1 | Tablet 支持；
+    //       官方要求继续按“受限权限/ACL”路线申请；已按 user_grant 要求填写 reason/usedScene）。
+    //       当前版本仅声明、尚未在运行时申请（UserDir.ensureUserDirAccess 无调用点；FileSyncState.useUserDir 恒 false），
+    //       个人文件离线镜像默认落应用沙箱；是否启用公共目录同步或移除该权限待项目方决策。
+    //   · 相机 —— 不声明。当前代码未接入扫码（无 Scan Kit / startScanForResult 调用），无相机权限需求。
+    //   · 通知 —— 不声明。本地系统通知（services/AtNotify.ets：notificationManager.publish / requestEnableNotification）
+    //       无需声明权限，用户通过 requestEnableNotification 授权；应用启动时检测到未授权会引导一次
+    //       （另外还有应用内顶部卡片 components/NotifyCard.ets，两条通道并存）；未接入远程推送（Push Kit）。
+    //   · 文件读取/写入媒体 —— 不声明。用系统 picker（DocumentViewPicker，独立进程授予 URI）。
+    //       （公共 Documents 的 READ_WRITE_DOCUMENTS_DIRECTORY 是单独的受限权限，见上。）
+    //   · 剪贴板写入（复制消息）、分享（Share Kit）、打开外部链接（Want.viewData）均无需权限声明。
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.INTERNET"
+      },
+      // 公共目录 Documents 读写（用户授权 user_grant / normal；支持 PC/2in1 | Tablet；官方要求按受限权限 ACL 路线申请）：
+      // 用于个人文件离线镜像同步到「个人 > 文档 > AgentTeams」：仅在支持设备（非手机）的「同步设置 → 同步目录」
+      // 由用户主动开启时申请（ensureUserDirAccess）；成功后镜像根切到公共目录并触发全量校验，失败保持沙箱；
+      // 手机不显示入口、默认镜像写应用沙箱。上架发布前需补齐受限权限 ACL/Profile。
+      // 注：fileShare.persistPermission 走的 FILE_ACCESS_PERSIST 路线已证伪
+      // （picker 目录 URI 上 mkdir/open 全 ENOENT），不再声明。
+      {
+        "name": "ohos.permission.READ_WRITE_DOCUMENTS_DIRECTORY",
+        "reason": "$string:reason_user_documents_dir",
+        "usedScene": {
+          "abilities": ["EntryAbility"],
+          "when": "inuse"
+        }
+      }
+    ],
+    "metadata": [
+      {
+        "name": "ohos.arkui.UIMaterial.state",
+        "value": "enable"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "EntryAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:EntryAbility_desc",
+        "icon": "$media:layered_image",
+        // 名称与 app.json5 的 label 共用同一个字符串资源：两处引用同一资源 id 时，
+        // 系统（bms）解析 app 级 label 的 id 不会落到能力级的另一个资源上
+        "label": "$string:app_name",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        // 折叠屏旋转口径（官方 faqs-arkui-362）：声明 unspecified（不静态锁方向），
+        // 由 EntryAbility 按折叠态实时 setPreferredOrientation：窄态锁定竖屏、展开态自由旋转
+        "orientation": "unspecified",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "EntryBackupAbility",
+        "srcEntry": "./ets/entrybackupability/EntryBackupAbility.ets",
+        "type": "backup",
+        "exported": false,
+        "metadata": [
+          {
+            "name": "ohos.extension.backup",
+            "resource": "$profile:backup_config"
+          }
+        ],
+      }
+    ]
+  }
+}

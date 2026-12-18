@@ -1,0 +1,336 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#0E0D0C"
+    },
+    {
+      "name": "card_bg",
+      "value": "#262626"
+    },
+    {
+      "name": "input_text",
+      "value": "#FAFAFA"
+    },
+    {
+      "name": "placeholder",
+      "value": "#A8A8A8"
+    },
+    {
+      "name": "text_primary_strong",
+      "value": "#FAFAFA"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#B3B3B3"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#8A8A8A"
+    },
+    {
+      "name": "btn_gray_text",
+      "value": "#E0E0E0"
+    },
+    {
+      "name": "status_idle",
+      "value": "#8A8A8A"
+    },
+    {
+      "name": "status_warning",
+      "value": "#F0B04F"
+    },
+    {
+      "name": "status_success",
+      "value": "#43D17C"
+    },
+    {
+      "name": "stat_running",
+      "value": "#4D9FFF"
+    },
+    {
+      "name": "status_error",
+      "value": "#FF6A5E"
+    },
+    {
+      "name": "error_soft_bg",
+      "value": "#14FF4D4F"
+    },
+    {
+      "name": "error_soft_border",
+      "value": "#4DFF4D4F"
+    },
+    {
+      "name": "wf_purple",
+      "value": "#9254DE"
+    },
+    {
+      "name": "wf_purple_end",
+      "value": "#B37FE8"
+    },
+    {
+      "name": "wf_purple_tint",
+      "value": "#269254DE"
+    },
+    {
+      "name": "success_bg",
+      "value": "#173524"
+    },
+    {
+      "name": "danger_bg",
+      "value": "#3D2320"
+    },
+    {
+      "name": "warning_bg",
+      "value": "#3A2F17"
+    },
+    {
+      "name": "page_bg",
+      "value": "#0E0D0C"
+    },
+    {
+      "name": "page_bg_trans",
+      "value": "#000E0D0C"
+    },
+    {
+      "name": "card_surface",
+      "value": "#211F1C"
+    },
+    {
+      "name": "tab_faint",
+      "value": "#BDB5AA"
+    },
+    {
+      "name": "wf_ready_cyan",
+      "value": "#13C2C2"
+    },
+    {
+      "name": "line",
+      "value": "#37332E"
+    },
+    {
+      "name": "card_glass",
+      "value": "#33FFFFFF"
+    },
+    {
+      "name": "composer_frost_bg",
+      "value": "#E61C1C1E"
+    },
+    {
+      "name": "sheet_card_bg",
+      "value": "#3C3934"
+    },
+    {
+      "name": "sheet_card_bg_trans",
+      "value": "#003C3934"
+    },
+    {
+      "name": "kb_graph_root",
+      "value": "#FF7F16"
+    },
+    {
+      "name": "kb_graph_direct",
+      "value": "#389E5C"
+    },
+    {
+      "name": "kb_graph_file",
+      "value": "#A29A92"
+    },
+    {
+      "name": "kb_agent_c1",
+      "value": "#FF7F16"
+    },
+    {
+      "name": "kb_agent_c2",
+      "value": "#1677FF"
+    },
+    {
+      "name": "kb_agent_c3",
+      "value": "#52C41A"
+    },
+    {
+      "name": "kb_agent_c4",
+      "value": "#F5222D"
+    },
+    {
+      "name": "kb_agent_c5",
+      "value": "#722ED1"
+    },
+    {
+      "name": "kb_agent_c6",
+      "value": "#FA8C16"
+    },
+    {
+      "name": "kb_agent_c7",
+      "value": "#13C2C2"
+    },
+    {
+      "name": "kb_agent_c8",
+      "value": "#EB2F96"
+    },
+    {
+      "name": "kb_active_text",
+      "value": "#CCFFFFFF"
+    },
+    {
+      "name": "kb_active_meta",
+      "value": "#B3FFFFFF"
+    },
+    {
+      "name": "skill_cell_on_border",
+      "value": "#804D9FFF"
+    },
+    {
+      "name": "skill_cell_on_bg",
+      "value": "#0F4D9FFF"
+    },
+    {
+      "name": "tag_blue_bg",
+      "value": "#111A2C"
+    },
+    {
+      "name": "tag_blue_border",
+      "value": "#15325B"
+    },
+    {
+      "name": "tag_blue_text",
+      "value": "#69B1FF"
+    },
+    {
+      "name": "tag_green_bg",
+      "value": "#162312"
+    },
+    {
+      "name": "tag_green_border",
+      "value": "#274916"
+    },
+    {
+      "name": "tag_green_text",
+      "value": "#49AA19"
+    },
+    {
+      "name": "tag_orange_bg",
+      "value": "#2B1D14"
+    },
+    {
+      "name": "tag_orange_border",
+      "value": "#594214"
+    },
+    {
+      "name": "tag_orange_text",
+      "value": "#FFC069"
+    },
+    {
+      "name": "tag_red_bg",
+      "value": "#281717"
+    },
+    {
+      "name": "tag_red_border",
+      "value": "#5C1E21"
+    },
+    {
+      "name": "tag_red_text",
+      "value": "#FF7875"
+    },
+    {
+      "name": "tag_volcano_bg",
+      "value": "#261915"
+    },
+    {
+      "name": "tag_volcano_border",
+      "value": "#5E2919"
+    },
+    {
+      "name": "tag_volcano_text",
+      "value": "#FF7A45"
+    },
+    {
+      "name": "tag_purple_bg",
+      "value": "#1B1825"
+    },
+    {
+      "name": "tag_purple_border",
+      "value": "#382357"
+    },
+    {
+      "name": "tag_purple_text",
+      "value": "#B37FEB"
+    },
+    {
+      "name": "accent_soft_border",
+      "value": "#66FF7F16"
+    },
+    {
+      "name": "accent_soft_bg",
+      "value": "#14FF7F16"
+    },
+    {
+      "name": "appr_card_border",
+      "value": "#59F5222D"
+    },
+    {
+      "name": "banner_danger_text",
+      "value": "#FF7875"
+    },
+    {
+      "name": "banner_danger_border",
+      "value": "#59FF4D4F"
+    },
+    {
+      "name": "accent_faint_bg",
+      "value": "#0FFF7F16"
+    },
+    {
+      "name": "ok_soft_bg",
+      "value": "#1452C41A"
+    },
+    {
+      "name": "warn_soft_bg",
+      "value": "#1AFAAD14"
+    },
+    {
+      "name": "neutral_soft_bg",
+      "value": "#14808080"
+    },
+    {
+      "name": "neutral_faint_bg",
+      "value": "#0F808080"
+    },
+    {
+      "name": "cred_dot_on",
+      "value": "#49AA19"
+    },
+    {
+      "name": "cred_dot_off",
+      "value": "#595959"
+    },
+    {
+      "name": "sig_decision",
+      "value": "#4096FF"
+    },
+    {
+      "name": "sig_verdict",
+      "value": "#9254DE"
+    },
+    {
+      "name": "sig_mismatch",
+      "value": "#FF7875"
+    },
+    {
+      "name": "sig_complete",
+      "value": "#73D13D"
+    },
+    {
+      "name": "sig_artifact",
+      "value": "#13C2C2"
+    },
+    {
+      "name": "sig_attention",
+      "value": "#FFC53D"
+    },
+    {
+      "name": "wf_count_badge",
+      "value": "#8C8C8C"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "routerMap": [
+    {
+      "name": "settings",
+      "pageSourceFile": "src/main/ets/pages/SettingsPage.ets",
+      "buildFunction": "SettingsPageBuilder"
+    },
+    {
+      "name": "accounts",
+      "pageSourceFile": "src/main/ets/pages/AccountCenterPage.ets",
+      "buildFunction": "AccountCenterPageBuilder"
+    },
+    {
+      "name": "accountadd",
+      "pageSourceFile": "src/main/ets/pages/AccountAddPage.ets",
+      "buildFunction": "AccountAddPageBuilder"
+    },
+    {
+      "name": "chatroom",
+      "pageSourceFile": "src/main/ets/pages/ChatRoomPage.ets",
+      "buildFunction": "ChatRoomPageBuilder"
+    },
+    {
+      "name": "roomdetail",
+      "pageSourceFile": "src/main/ets/pages/RoomDetailPage.ets",
+      "buildFunction": "RoomDetailPageBuilder"
+    },
+    {
+      "name": "wfproject",
+      "pageSourceFile": "src/main/ets/pages/WfProjectPage.ets",
+      "buildFunction": "WfProjectPageBuilder"
+    },
+    {
+      "name": "chatsearch",
+      "pageSourceFile": "src/main/ets/pages/ChatSearchPage.ets",
+      "buildFunction": "ChatSearchPageBuilder"
+    },
+    {
+      "name": "notifycenter",
+      "pageSourceFile": "src/main/ets/pages/NotificationCenterPage.ets",
+      "buildFunction": "NotificationCenterPageBuilder"
+    },
+    {
+      "name": "artifacts",
+      "pageSourceFile": "src/main/ets/pages/ArtifactsPage.ets",
+      "buildFunction": "ArtifactsPageBuilder"
+    },
+    {
+      "name": "ops",
+      "pageSourceFile": "src/main/ets/pages/OpsPage.ets",
+      "buildFunction": "OpsPageBuilder"
+    },
+    {
+      "name": "opslog",
+      "pageSourceFile": "src/main/ets/pages/OpsLogPage.ets",
+      "buildFunction": "OpsLogPageBuilder"
+    },
+    {
+      "name": "audit",
+      "pageSourceFile": "src/main/ets/pages/AuditPage.ets",
+      "buildFunction": "AuditPageBuilder"
+    },
+    {
+      "name": "models",
+      "pageSourceFile": "src/main/ets/pages/ModelsPage.ets",
+      "buildFunction": "ModelsPageBuilder"
+    },
+    {
+      "name": "team",
+      "pageSourceFile": "src/main/ets/pages/TeamPage.ets",
+      "buildFunction": "TeamPageBuilder"
+    },
+    {
+      "name": "teamlist",
+      "pageSourceFile": "src/main/ets/pages/TeamListPage.ets",
+      "buildFunction": "TeamListPageBuilder"
+    },
+    {
+      "name": "teamdetail",
+      "pageSourceFile": "src/main/ets/pages/TeamDetailPage.ets",
+      "buildFunction": "TeamDetailPageBuilder"
+    },
+    {
+      "name": "teammember",
+      "pageSourceFile": "src/main/ets/pages/TeamMemberListPage.ets",
+      "buildFunction": "TeamMemberListPageBuilder"
+    },
+    {
+      "name": "workerdetail",
+      "pageSourceFile": "src/main/ets/pages/TeamMemberListPage.ets",
+      "buildFunction": "WorkerDetailPageBuilder"
+    },
+    {
+      "name": "skills",
+      "pageSourceFile": "src/main/ets/pages/SkillsPage.ets",
+      "buildFunction": "SkillsPageBuilder"
+    },
+    {
+      "name": "knowledge",
+      "pageSourceFile": "src/main/ets/pages/KnowledgePage.ets",
+      "buildFunction": "KnowledgePageBuilder"
+    },
+    {
+      "name": "crdmanage",
+      "pageSourceFile": "src/main/ets/pages/CrdManagePage.ets",
+      "buildFunction": "CrdManagePageBuilder"
+    },
+    {
+      "name": "teamaccess",
+      "pageSourceFile": "src/main/ets/pages/TeamAccessPage.ets",
+      "buildFunction": "TeamAccessPageBuilder"
+    },
+    {
+      "name": "millforge",
+      "pageSourceFile": "src/main/ets/components/millforge/MillforgePage.ets",
+      "buildFunction": "MillforgePageBuilder"
+    },
+    {
+      "name": "humanfiles",
+      "pageSourceFile": "src/main/ets/pages/HumanFilesPage.ets",
+      "buildFunction": "HumanFilesPageBuilder"
+    },
+    {
+      "name": "rtdiag",
+      "pageSourceFile": "src/main/ets/pages/RuntimeDiagnosticsPage.ets",
+      "buildFunction": "RuntimeDiagnosticsPageBuilder"
+    },
+    {
+      "name": "traces",
+      "pageSourceFile": "src/main/ets/pages/TracesPage.ets",
+      "buildFunction": "TracesPageBuilder"
+    },
+    {
+      "name": "licenses",
+      "pageSourceFile": "src/main/ets/pages/LicensesPage.ets",
+      "buildFunction": "LicensesPageBuilder"
+    }
+  ]
+}
